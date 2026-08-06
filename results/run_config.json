@@ -1,0 +1,27 @@
+{
+  "m": 12,
+  "window": 8,
+  "n_sessions": 250,
+  "train_frac": 0.7,
+  "search_epochs": 15,
+  "final_epochs": 30,
+  "lr": 0.02,
+  "margins": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 0,
+  "trace_length": 19576,
+  "selected_architecture": {
+    "L": 1,
+    "N": 5
+  },
+  "final_val_acc": 0.7000973709834469,
+  "baseline_val_acc": 0.4411992096898892,
+  "ig_degradation_rate": 0.01481355355014473,
+  "ig_avg_power_fraction": 0.499319168148128,
+  "oracle_avg_power_fraction": 0.2876697214972939
+}
